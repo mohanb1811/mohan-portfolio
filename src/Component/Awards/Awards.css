@@ -1,0 +1,81 @@
+
+/* Header */
+.awards-tag {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 1px solid #d8d5c8;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #647b38;
+}
+
+.awards-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #172033;
+  font-family: "Playfair Display", serif;
+  margin-top: 18px;
+  margin-bottom: 12px;
+}
+
+.awards-divider {
+  width: 50px;
+  height: 3px;
+  background: #647b38;
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Card */
+.award-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 30px 36px;
+  height: 100%;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.award-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.1);
+}
+
+/* Icon circle */
+.award-icon-wrap {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #f5f0e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.award-icon {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+/* Text */
+.award-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #172033;
+  margin-bottom: 12px;
+}
+
+.award-desc {
+  font-size: 0.9rem;
+  color: #6b7280;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 576px) {
+  .awards-title {
+    font-size: 2.2rem;
+  }
+}

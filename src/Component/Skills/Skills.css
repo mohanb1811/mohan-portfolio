@@ -1,0 +1,78 @@
+
+.skill-tag {
+  padding: 12px 25px;
+  border: 1px solid #d8d5c8;
+  border-radius: 30px;
+  font-size: 14px;
+  letter-spacing: 4px;
+  color: #647b38;
+}
+
+.skills-title {
+  font-size: 4rem;
+  margin-top: 25px;
+  font-weight: 700;
+  color: #172033;
+  font-family: "Playfair Display", serif;
+}
+
+.skills-subtitle {
+  color: #6b7280;
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: auto;
+}
+
+.skills-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.skill-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.group-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin: 0;
+}
+
+.pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-size: 14px;
+  color: #172033;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+  cursor: default;
+}
+
+.pill:hover {
+  background: #f0f4e8;
+  border-color: #647b38;
+  transform: translateY(-2px);
+}
+
+.pill-icon {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #647b38;
+}

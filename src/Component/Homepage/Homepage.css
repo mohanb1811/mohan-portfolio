@@ -1,0 +1,118 @@
+.hero-section {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #172033;
+
+  font-family: "Playfair Display", serif;
+}
+
+.hero-title span {
+  color: #f59e0b;
+}
+
+.hero-subtitle {
+  margin-top: 25px;
+  font-size: 1.2rem;
+  color: #5d6472;
+}
+
+.hero-subtitle strong {
+  color: #f59e0b;
+}
+
+.skill-tags {
+  margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-tags span {
+  border: 1px solid #ddd;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #f8f8f8;
+  font-size: 15px;
+}
+.btn-perium{
+    background-color: #1e293b;
+    border-radius: 8px;
+}
+.profile-img {
+  max-width: 350px;
+  border-radius: 50%;
+  border: 8px solid #f5f5f5;
+}
+
+/* Annimations */
+.image-wrapper{
+  position: relative;
+  display: inline-block;
+}
+
+/* .badge{
+
+  position: absolute;
+  background: #1e293b;
+  padding: 0.35em 0.65em;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.1);
+  height: 50px;
+  animation: float 3s ease-in-out infinite;
+} */
+.badge {
+  position: absolute;
+  background: #1e293b;
+  color: white;
+
+  padding: 12px 20px;
+  border-radius: 12px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,.15);
+
+  animation: float 3s ease-in-out infinite;
+}
+.badge-top{
+  top: 20%;
+  left: -100px;
+}
+
+.badge-right {
+  top: 20%;
+  right: -70px;
+
+  background: #f59e0b;
+  color: white;
+}
+
+.badge-bottom {
+  bottom: 18%;
+  left: -80px;
+
+  background: #3b82f6;
+  color: white;
+}
+
+@keyframes float{
+  0%{
+    transform: translateY(0px);
+  }
+
+  50%{
+    transform: translateY(-12px);
+  }
+
+  100%{
+    transform: translateY(0px);
+  }
+}

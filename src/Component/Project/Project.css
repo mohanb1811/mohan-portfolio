@@ -1,0 +1,191 @@
+
+
+.proj-tag {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 1px solid #d8d5c8;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #647b38;
+}
+
+.proj-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #172033;
+  font-family: "Playfair Display", serif;
+  margin-top: 18px;
+  margin-bottom: 12px;
+}
+
+.proj-subtitle {
+  color: #6b7280;
+  font-size: 1.05rem;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+/* Card */
+.proj-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.proj-card--hovered {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12);
+}
+
+/* Image area */
+.proj-image {
+  position: relative;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Real screenshot image */
+.proj-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.proj-card--hovered .proj-img {
+  transform: scale(1.04);
+}
+
+/* Fallback initials */
+.proj-initials {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.18);
+  letter-spacing: 6px;
+  font-family: "Playfair Display", serif;
+  user-select: none;
+}
+
+/* Badge */
+.proj-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+/* Live button */
+.proj-live-btn {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  background: #fff;
+  color: #172033;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.proj-live-btn:hover {
+  background: #647b38;
+  color: #fff;
+}
+
+/* Body */
+.proj-body {
+  padding: 24px 26px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.proj-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #172033;
+  margin-bottom: 2px;
+}
+
+.proj-sub {
+  font-size: 0.82rem;
+  color: #f59e0b;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.proj-desc {
+  font-size: 0.88rem;
+  color: #4b5563;
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+/* Stats */
+.proj-stat {
+  font-size: 0.78rem;
+  color: #374151;
+  background: #f3f4f6;
+  padding: 5px 11px;
+  border-radius: 8px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.proj-hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 14px 0 12px;
+}
+
+/* Pills */
+.proj-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.proj-pill {
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  font-size: 11.5px;
+  color: #374151;
+  font-weight: 500;
+}
+
+@media (max-width: 576px) {
+  .proj-title {
+    font-size: 2rem;
+  }
+  .proj-image {
+    height: 160px;
+  }
+}

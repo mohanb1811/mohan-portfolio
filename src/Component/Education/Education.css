@@ -1,0 +1,91 @@
+
+
+/* Header */
+.edu-tag {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 1px solid #d8d5c8;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color:#f59e0b ;
+}
+
+.edu-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #172033;
+  font-family: "Playfair Display", serif;
+  margin-top: 18px;
+  margin-bottom: 12px;
+}
+
+.edu-divider {
+  width: 50px;
+  height: 3px;
+  background: #f59e0b;
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Card */
+.edu-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px 28px;
+  height: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border-top: 3px solid #f59e0b;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.09);
+}
+
+/* Icon */
+.edu-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #f0f4e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.edu-icon {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+/* Text */
+.edu-degree {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #172033;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.edu-college {
+  font-size: 0.88rem;
+  color: #f59e0b;
+  margin-bottom: 10px;
+}
+
+.edu-year {
+  font-size: 0.82rem;
+  color: #f59e0b;
+  font-family: monospace;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+@media (max-width: 576px) {
+  .edu-title {
+    font-size: 2.2rem;
+  }
+}
