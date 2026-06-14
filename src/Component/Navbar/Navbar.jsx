@@ -16,48 +16,106 @@ const navLinks = [
 
 export default function Navbar() {
   const location = useLocation();
-  const [open, setOpen] = useState(false);
+  const [show, setShow] = useState(false);
+
+  const handleClose = () => setShow(false);
+  const handleShow = () => setShow(true);
 
   return (
-    <nav className="navbar navbar-expand-lg custom-navbar">
-      <div className="container-fluid px-5">
+    <>
+      <nav className="navbar custom-navbar">
+        <div className="container-fluid px-4">
+          {/* Brand */}
+          <Link className="navbar-brand custom-brand" to="/">
+            Mohan B
+          </Link>
 
-        {/* Brand */}
-        <Link className="navbar-brand custom-brand" to="/">
-          Mohan B
-        </Link>
+          {/* Mobile toggler — visible only on small screens */}
+          <button
+            className="navbar-toggler d-lg-none custom-toggler"
+            type="button"
+            onClick={handleShow}
+            aria-label="Open navigation"
+          >
+            <span className="navbar-toggler-icon"></span>
+          </button>
 
-        {/* Mobile toggler */}
-        <button
-          className="navbar-toggler"
-          type="button"
-          onClick={() => setOpen(!open)}
-          aria-label="Toggle navigation"
-        >
-          <span className="navbar-toggler-icon"></span>
-        </button>
+          {/* Desktop links — hidden on mobile */}
+          <div className="d-none d-lg-flex">
+            <ul className="navbar-nav flex-row ms-auto gap-1">
+              {navLinks.map((link) => (
+                <li className="nav-item" key={link.label}>
+                  <Link
+                    to={link.to}
+                    className={`nav-link custom-link ${
+                      location.pathname === link.to ? "active-link" : ""
+                    }`}
+                  >
+                    {link.label}
+                    {location.pathname === link.to && (
+                      <span className="active-underline"></span>
+                    )}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </nav>
 
-        {/* Links */}
-        <div className={`collapse navbar-collapse ${open ? "show" : ""}`}>
-          <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
+      {/* ── Bootstrap Offcanvas (mobile only) ── */}
+      {/* Backdrop */}
+      {show && (
+        <div
+          className="offcanvas-backdrop fade show"
+          onClick={handleClose}
+        ></div>
+      )}
+
+      <div
+        className={`offcanvas offcanvas-end custom-offcanvas ${show ? "show" : ""}`}
+        tabIndex="-1"
+        aria-label="Navigation menu"
+      >
+        {/* Offcanvas header */}
+        <div className="offcanvas-header custom-offcanvas-header">
+          <Link
+            className="offcanvas-title custom-brand"
+            to="/"
+            onClick={handleClose}
+          >
+            Mohan B
+          </Link>
+          <button
+            type="button"
+            className="btn-close btn-close-white"
+            onClick={handleClose}
+            aria-label="Close"
+          ></button>
+        </div>
+
+        {/* Offcanvas body */}
+        <div className="offcanvas-body custom-offcanvas-body">
+          <ul className="navbar-nav">
             {navLinks.map((link) => (
               <li className="nav-item" key={link.label}>
                 <Link
                   to={link.to}
-                  className={`nav-link custom-link ${location.pathname === link.to ? "active-link" : ""}`}
-                  onClick={() => setOpen(false)}
+                  className={`nav-link custom-link-mobile ${
+                    location.pathname === link.to ? "active-link-mobile" : ""
+                  }`}
+                  onClick={handleClose}
                 >
                   {link.label}
                   {location.pathname === link.to && (
-                    <span className="active-underline"></span>
+                    <span className="active-underline-mobile"></span>
                   )}
                 </Link>
               </li>
             ))}
           </ul>
         </div>
-
       </div>
-    </nav>
+    </>
   );
 }
